@@ -1,0 +1,14 @@
+{
+	"name": "tsdown-pnp-bug-repro",
+	"version": "1.0.0",
+	"type": "module",
+	"packageManager": "yarn@4.6.0",
+	"scripts": {
+		"build": "tsdown",
+		"build:workaround": "tsdown src/index.ts --format esm"
+	},
+	"devDependencies": {
+		"tsdown": "0.17.2",
+		"typescript": "5.9.3"
+	}
+}
